@@ -8,6 +8,10 @@ Die Schriftrolle enthält ein Gedicht, dass alle 4 Elemente in jeweils einer Str
 die letzte Strophe deutet die Wichtigkeit des Kelches an.
 
 Sobald man die Taverne verlässt verschwindet sie.
+Der Spieler kann sich im Dorf umschauen, bewegen und mit den wenigen verbliebenden Characteren unterhalten.
+
+## Charactere
+
 
 ## Orte:
 - Verlassendes Dorf
@@ -17,6 +21,9 @@ Sobald man die Taverne verlässt verschwindet sie.
 - Quest
 - Kelch
 - Der erste [MacGuffin](https://de.wikipedia.org/wiki/MacGuffin)
+
+## Nebenquests
+
 
 # Kapitel 2
 ## Geplanter Verlauf
