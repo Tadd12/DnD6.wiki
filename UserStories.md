@@ -10,7 +10,7 @@
 - Dialogmöglichkeiten mit Charakteren auf der Map
 - Manuelle Rollenauswahl
 - Aktionen erfordern Würfe
-- Leveling
+- Level ups
 
 # Wichtig aber nicht notwendig (3)
 
