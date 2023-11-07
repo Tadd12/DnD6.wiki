@@ -9,3 +9,4 @@ In this Wiki you can find everything concerning the Course of the DnD6 Game:
 
 You can also find everything conserning the Development:
 - [User Stories](UserStories)
+- [DevelopmentGuidelines](DevelopmentGuidelines)
