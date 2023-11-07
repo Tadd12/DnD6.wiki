@@ -11,15 +11,13 @@
 - Variable or function names should follow the PascalCase starting in lower case for example: ``thisIsAVariable1``
 - Class names should also follow the PascalCase but starting in upper case for example: ``ThisIsAClass1``
 - Signals in past tense example: ``itemDropped``
-- Every function and class should have a docString/comment where the function/class and its input are explained:
+- Every function and class should have a comment where the function/class and its input are explained:
 ```Python
+## This can do Something, idk
+## firstParameter (str): is the first Parameter
+## secondParameter (str or int): is the second Parameter
+## returns: (int) Something
 func thisCanDoSth(firstParameter, secondParameter):
-    """
-       This can do Something, idk
-       firstParameter (str): is the first Parameter
-       secondParameter (str or int): is the second Parameter
-       returns: (int) Something
-    """
     ...
 ```
 
