@@ -1,7 +1,7 @@
 # Kapitel 1 (Einleitung)
 ## Geplanter Verlauf
 Die Spieler werden während des PnP-Spielens in die Welt gezogen.
-Die Spieler erwachen als ihre Charactere in der PnP Welt.
+Die Spieler erwachen als ihre Charaktere in der PnP Welt.
 Sie erwachen in einer verlassenden, zugewachsenden Taverne.
 Auf einem Tisch in der Taverne befindet sich eine Schriftrolle und ein Kelch.
 Die Schriftrolle enthält ein Gedicht, dass alle 4 Elemente in jeweils einer Strophe representiert,
