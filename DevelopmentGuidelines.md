@@ -22,6 +22,6 @@ func thisCanDoSth(firstParameter, secondParameter):
 ```
 
 # Work Flow
-- Meaningfull and reasonable commit-messages
+- Meaningful and reasonable commit-messages
 - Each pull request must be reviewed by at least one other Member
 - No pushes on main without consent by more than 50% of the group.
