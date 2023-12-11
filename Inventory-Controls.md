@@ -13,7 +13,7 @@
 - **Double Left Click:** Double left-clicking on an item will collect all similar items into your hand. This is useful for quick consolidation of the same type of item.
 
 #### **4. Accessing Item Options**
-- **Right Click on Item:** To open an item's option menu, hold down the right click on the item. This menu might provide additional actions you can perform with the item.
+- **Right Click on Item:** To open an item's option menu, right click on the item. This menu might provide additional actions you can perform with the item.
 
 #### **5. Placing Single Instances**
 - **Right Click with Item in Hand:** 
