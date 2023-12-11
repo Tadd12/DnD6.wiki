@@ -1,44 +1,23 @@
-# Kapitel 1 (Einleitung)
-## Geplanter Verlauf
-Die Spieler werden während des PnP-Spielens in die Welt gezogen.
-Die Spieler erwachen als ihre Charaktere in der PnP Welt.
-Sie erwachen in einer verlassenden, zugewachsenen Taverne.
-Auf einem Tisch in der Taverne befindet sich eine Schriftrolle und ein Kelch.
-Die Schriftrolle enthält ein Gedicht, dass alle 4 Elemente in jeweils einer Strophe repräsentiert,
-die letzte Strophe deutet die Wichtigkeit des Kelches an.
+# Chapter 1 (Town and Taverne)
+The Player will be sucked into the PnP-World while playing PnP.
+They awake as their Character in a abandoned, overgrown tavern.
+on a table in the taverne are a scroll and a chalice.
+The scroll contains a Poem explaining the chalice and a little stone.
 
-Sobald man die Taverne verlässt verschwindet sie.
-Der Spieler kann sich im Dorf umschauen, bewegen und mit den wenigen verbliebenden Charakteren unterhalten.
+When the player leave the tavern it vanishes.
+The player can talk to people in the town.
 
-## Charaktere
 
+
+
+## Characters
+3 im Characters
 
 ## Orte:
-- Verlassendes Dorf
-- Wald
+- Town
+- Tavern
 
 ## Wichtige Gegenstände:
-- Quest
-- Kelch
-- Der erste [MacGuffin](https://de.wikipedia.org/wiki/MacGuffin)
-
-## Nebenquests
-
-
-# Kapitel 2
-## Geplanter Verlauf
-## Orte:
-- Stadt
-- See
-
-## Wichtige Gegenstände:
-- 2 weitere [MacGuffin](https://de.wikipedia.org/wiki/MacGuffin)
-
-# Kapitel 3 (Ende)
-## Geplanter Verlauf
-## Orte:
-- Vulkan
-- Heiligtum
-
-## Wichtige Gegenstände:
-- Letzter [MacGuffin](https://de.wikipedia.org/wiki/MacGuffin)
+- scroll
+- chalice 
+- First [MacGuffin](https://de.wikipedia.org/wiki/MacGuffin) (Edelstein: Herz des Berges)
