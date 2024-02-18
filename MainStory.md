@@ -13,11 +13,11 @@ The player can talk to people in the town.
 ## Characters
 3 im Characters
 
-## Places:
+## Places
 - Town
 - Tavern
 
-## Items:
+## Items
 - scroll
 - chalice 
 - First [MacGuffin](https://de.wikipedia.org/wiki/MacGuffin) (Edelstein: Herz des Berges)
