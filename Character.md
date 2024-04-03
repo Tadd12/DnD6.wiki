@@ -1,18 +1,18 @@
 # Main Characters
 
 1. Town Sheriff:
-   - Description: stalwart figure, with a broad build and a no-nonsense demeanor. He wears a badge of authority on his chest and carries a well-worn revolver at his hip.
-   - Role: lawkeeper of the town, maintain order and protect citizens. He becomes involved in the player's journey when they seek assistance with investigating the mine accident and dealing with potential threats.
+   - Description: stalwart figure, with a broad build and a no-nonsense demeanor. He wears a badge of authority on his chest and carries a well-worn revolver at his hip. He is the lawkeeper of the town, maintain order and protect citizens.
+   - Role:  The player seek his assistance with investigating the mine accident and dealing with potential threats.
    - Personality: Finn is authoritative and decisive, with a strong sense of justice and duty. He takes his role as sheriff seriously and expects others to respect the law. 
 
 2. Town Mayor:
    - Description: charismatic leader with a commanding presence and a warm smile. She dresses in elegant attire befitting her position and carries herself with grace and poise.
-   - Role: She becomes involved in the player's journey when they seek her aid in uncovering the truth behind the mine accident and its connection to the town's history.
+   - Role: The player seek her aid in uncovering the truth behind the mine accident and its connection to the town's history.
    - Personality: Mayor Amelia is diplomatic and eloquent, skilled at navigating the complexities of politics and negotiation. 
 
 3. Mysterious Wanderer:
    - Description: enigmatic figure shrouded in mystery, with piercing eyes and an aura of intrigue. He wears dark clothing that seems to blend seamlessly with the shadows and moves with the grace of a predator. He arrives in town under mysterious circumstances, his true motives and intentions unclear.
-   - Role: He becomes involved in the player's journey when they encounter him during their exploration of the town and seek his assistance or knowledge.
+   - Role: The player encounter him during their exploration of the town and seek his assistance or knowledge.
    - Personality: Aric is aloof and elusive, revealing little about himself or his past. He speaks in cryptic riddles and veiled hints, leaving others to wonder about his true nature and agenda. 
 
 
