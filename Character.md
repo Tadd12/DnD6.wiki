@@ -8,7 +8,7 @@
 2. Town Mayor:
    - Description: charismatic leader with a commanding presence and a warm smile. She dresses in elegant attire befitting her position and carries herself with grace and poise.
    - Role: The player seek her aid in uncovering the truth behind the mine accident and its connection to the town's history.
-   - Personality: Mayor Amelia is diplomatic and eloquent, skilled at navigating the complexities of politics and negotiation. 
+   - Personality: diplomatic and eloquent, skilled at navigating the complexities of politics and negotiation. 
 
 3. Mysterious Wanderer:
    - Description: enigmatic figure shrouded in mystery, with piercing eyes and an aura of intrigue. He wears dark clothing that seems to blend seamlessly with the shadows and moves with the grace of a predator. He arrives in town under mysterious circumstances, his true motives and intentions unclear.
