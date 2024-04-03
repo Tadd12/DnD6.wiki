@@ -1,7 +1,5 @@
 # Main Characters
 
-Of course, let's create three main characters for your storyline:
-
 1. Town Sheriff:
    - Description: stalwart figure, with a broad build and a no-nonsense demeanor. He wears a badge of authority on his chest and carries a well-worn revolver at his hip.
    - Role: lawkeeper of the town, maintain order and protect citizens. He becomes involved in the player's journey when they seek assistance with investigating the mine accident and dealing with potential threats.
@@ -21,7 +19,7 @@ Of course, let's create three main characters for your storyline:
 
 
 
-# Secondary character
+# Secondary characters
 
   - old mine worker
     - the player learns about a mine accident that happened during a raid by bandits.
