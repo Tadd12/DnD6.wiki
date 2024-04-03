@@ -1,5 +1,5 @@
 # Taverne
-- intierior design
+- interior design
   - bar
     - drings behind bar
   - table
