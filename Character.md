@@ -1,5 +1,8 @@
 # Main Characters
 
+
+# Secondary character
+
   - old mine worker
     - the player learns about a mine accident that happened during a raid by bandits.
   - widow of a dead mine worker
