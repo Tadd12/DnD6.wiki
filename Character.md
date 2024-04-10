@@ -5,8 +5,6 @@
   - Role: Thistle offers the player her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the player on their journey, from healing salves to potions of protection against the dangers lurking in the mine.
   - Personality: compassionate and empathetic, with a deep love for the natural world and all its inhabitants. 
 
- 
-
 - stone troll named brock
    - 
 
