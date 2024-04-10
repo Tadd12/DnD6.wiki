@@ -1,10 +1,11 @@
 # Main Characters
 
-- Fairy child (Herbalist): Helvina (name)
+- Fairy child (Herbalist):
+  - Name : Helvina
   - Description: Thistle is a gentle soul with a deep connection to nature. She wears a cloak woven from leaves and flowers and carries a basket filled with herbs and botanical specimens.
+  - Animation: when she jumps, then the wings are flapping. 
   - Personality: compassionate and empathetic, with a deep love for the natural world and all its inhabitants. 
-  - Animation: when she jumps, then the wings are flapping.  
-  - Capacities : Thistle offers the player her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the player on their journey, from healing salves to potions of protection against the dangers lurking in the mine.
+  - Capacities : The players uses her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the players on their journey, from healing salves to potions of protection against the dangers lurking in the mine.
 
 - stone troll named brock
    - ...
