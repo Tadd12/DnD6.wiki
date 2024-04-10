@@ -7,9 +7,11 @@
   - Personality: compassionate and empathetic, with a deep love for the natural world and all its inhabitants. 
   - Capacities : The players uses her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the players on their journey, from healing salves to potions of protection against the dangers lurking in the mine.
 
-- stone troll named brock
-   - ...
-
+- Stone troll : 
+  - Name : Brock
+  - Description : 
+  - Personality : 
+  - Capacities : 
 
 
 # Secondary characters
