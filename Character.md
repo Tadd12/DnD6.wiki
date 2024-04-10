@@ -23,7 +23,7 @@
     
 
 
-- Retired Adventurer (Mine Yorker)
+- Retired Adventurer (Mine worker)
   - Description: Bran is a rugged warrior with a weather-beaten face and a scar running across one eye. He wears worn armor adorned with symbols of his past exploits and carries a trusty sword at his side.
   - Role:  The player learns about a mine accident that happened during a raid by bandits. Bran offers the player his experience as a seasoned adventurer. He can teach the player combat techniques and share stories of his past adventures, offering valuable insights into the dangers they may face in the mine.
   - Personality: stoic and pragmatic, with a no-nonsense approach to life. 
