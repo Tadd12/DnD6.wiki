@@ -16,7 +16,7 @@
    -  the player learns that the husband was the protector of the "heart of the mountain"
 
 
-- Blacksmith
+- Blacksmith (Sheriff)
    - Description: stalwart figure, with a broad build and a no-nonsense demeanor. He wears a badge of authority on his chest and carries a well-worn revolver at his hip. He is the lawkeeper of the town, maintain order and protect citizens.
    - Role:  the player can get a hammer from him the helps to clear the entrance.
    - Personality: Finn is authoritative and decisive, with a strong sense of justice and duty. He takes his role as sheriff seriously and expects others to respect the law.
