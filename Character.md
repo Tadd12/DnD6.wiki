@@ -9,17 +9,24 @@
 
 # Secondary characters
 
-  - widow of a dead mine worker
-    - the player learns that the husband was the protector of the "heart of the mountain"
+ - widow of a dead mine worker
+  - Description: Seraphina is a scholarly woman with a keen intellect and a thirst for knowledge. She dresses in flowing robes adorned with intricate patterns and carries a worn leather satchel filled with scrolls and tomes.
+   - Role: Seraphina is the keeper of the town's history and lore. She can provide the player with valuable information about the mine's past, including its origins, notable events, and the significance of the "heart of the mountain."
+   - Personality: curious, inquisitive, always eager to uncover hidden truths and untangle mysteries.
+   -  the player learns that the husband was the protector of the "heart of the mountain"
+
+
   - Blacksmith
-    - the player can get a hammer the helps to clear the entrance
+   - Description: stalwart figure, with a broad build and a no-nonsense demeanor. He wears a badge of authority on his chest and carries a well-worn revolver at his hip. He is the lawkeeper of the town, maintain order and protect citizens.
+   - Role:  the player can get a hammer from him the helps to clear the entrance.
+   - Personality: Finn is authoritative and decisive, with a strong sense of justice and duty. He takes his role as sheriff seriously and expects others to respect the law.
+    
 
 
 - Town historian
-   - Description: Seraphina is a scholarly woman with a keen intellect and a thirst for knowledge. She dresses in flowing robes adorned with intricate patterns and carries a worn leather satchel filled with scrolls and tomes.
-   - Role: Seraphina is the keeper of the town's history and lore. She can provide the player with valuable information about the mine's past, including its origins, notable events, and the significance of the "heart of the mountain."
-   - Personality: curious, inquisitive, always eager to uncover hidden truths and untangle mysteries.
-   - the player learns about a mine accident that happened during a raid by bandits.
+ the player learns about a mine accident that happened during a raid by bandits.
+
+    -
 
 
 
@@ -28,11 +35,7 @@
   - Role: Bran offers the player his experience as a seasoned adventurer. He can teach the player combat techniques and share stories of his past adventures, offering valuable insights into the dangers they may face in the mine.
   - Personality: stoic and pragmatic, with a no-nonsense approach to life. 
 
-
-1. Town Sheriff:
-   - Description: stalwart figure, with a broad build and a no-nonsense demeanor. He wears a badge of authority on his chest and carries a well-worn revolver at his hip. He is the lawkeeper of the town, maintain order and protect citizens.
-   - Role:  The player seek his assistance with investigating the mine accident and dealing with potential threats.
-   - Personality: Finn is authoritative and decisive, with a strong sense of justice and duty. He takes his role as sheriff seriously and expects others to respect the law. 
+ 
 
 2. Town Mayor:
    - Description: charismatic leader with a commanding presence and a warm smile. She dresses in elegant attire befitting her position and carries herself with grace and poise.
