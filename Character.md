@@ -23,19 +23,18 @@
     
 
 
-- Town historian
-  - the player learns about a mine accident that happened during a raid by bandits.
-
-    -
-
-
-
-- Retired Adventurer:
+- Retired Adventurer (Mine Yorker)
   - Description: Bran is a rugged warrior with a weather-beaten face and a scar running across one eye. He wears worn armor adorned with symbols of his past exploits and carries a trusty sword at his side.
-  - Role: Bran offers the player his experience as a seasoned adventurer. He can teach the player combat techniques and share stories of his past adventures, offering valuable insights into the dangers they may face in the mine.
+  - Role:  The player learns about a mine accident that happened during a raid by bandits. Bran offers the player his experience as a seasoned adventurer. He can teach the player combat techniques and share stories of his past adventures, offering valuable insights into the dangers they may face in the mine.
   - Personality: stoic and pragmatic, with a no-nonsense approach to life. 
 
- 
+
+
+
+
+
+
+# characters for another chapter :)
 
 2. Town Mayor:
    - Description: charismatic leader with a commanding presence and a warm smile. She dresses in elegant attire befitting her position and carries herself with grace and poise.
