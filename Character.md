@@ -1,18 +1,20 @@
 # Main Characters
 
 - Fairy child (Herbalist):
-  - Name : Helvina
-  - Description: Thistle is a gentle soul with a deep connection to nature. She wears a cloak woven from leaves and flowers and carries a basket filled with herbs and botanical specimens.
+  - Name: Helvina
+  - Description: Helvina is a gentle soul, compassionate and empathetic, with a deep love and connection to the natural world and all its inhabitants.
+  - Outfit: Cloak woven from leaves and flowers, carries a basket filled with herbs and botanical specimens
   - Animation: when she jumps, then the wings are flapping. 
-  - Personality: compassionate and empathetic, with a deep love for the natural world and all its inhabitants. 
-  - Capacities : The players uses her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the players on their journey, from healing salves to potions of protection against the dangers lurking in the mine.
+  - Capacities: The players uses her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the players on their journey, from healing salves to potions of protection against the dangers lurking in the mine. She quickly comes across thrustworthy and her light-hearted cheerfulness has a direct impact on those around her. She is not really strong but can fly small distances and is a fast runner.
 
-- Stone troll : 
-  - Name : Brock
-  - Description : 
-  - Personality : 
-  - Capacities : 
+- Stone troll ():
+  - Name: Brock
+  - Description: Brock is a warm-hearted powerful troll with a calm beeing. He becomes a bit clumsy when he is under pressure or have a strong will to effect. Music and beauty of levity makes him sensual and loving immediately.
+  - Outfit: His massive  body is covered with an ingrown armour. He wears a [...]
+  - Animation:
+  - Capacities: Based on this look, he quickly comes across as dangerous but that first impression can change immediately when he choose the sensual first answer. His great strength and stabilty combinded with his mostly calm beeing can make him into great close-combat fighter without the need of any external aids.  
 
+- 
 
 # Secondary characters
 
