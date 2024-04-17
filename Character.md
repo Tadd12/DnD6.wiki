@@ -18,7 +18,7 @@
   - Name: Prof. Dr. Marjoulaine Lebuda
   - Description: A  elegant independent woman focused on their studies about hidden magical creatures. She handles rare and precise but even more powerful with the magician talents to take influence on beeings around her.
   - Outfit: She is long and thin and a long bordeau red dress and a fitting showl over head and shoulders encases her. 
-  - Capacities: Her huge knowladge about creatures and the fundamentals of beeing give her a sensual and accourate compassion. She can [...]
+  - Capacities: Her huge knowladge about creatures and the fundamentals of beeings give her a sensual and accourate compassion. She can [...]
 Her sleekly attractive aura combinded with her straight focus easily is interpreted as arrogant and audaciously. She has a fixed fabel for science.  
  
 
