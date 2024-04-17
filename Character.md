@@ -2,10 +2,10 @@
 
 - Fairy child (Herbalist):
   - Name: Helvina 
-  - Description: Helvina is a gentle soul, compassionate and empathetic, with a deep love and connection to the natural world and all its inhabitants.
+  - Description: Helvina is a gentle soul, compassionate and empathetic, with a deep love and connection to the natural world and all its inhabitants. As soon as danger approaches she can get a bit uncertain and flappy.
   - Outfit: Cloak woven from leaves and flowers, carries a basket filled with herbs and botanical specimens
-  - Animation: when she jumps, then the wings are flapping. 
-  - Capacities: The players uses her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the players on their journey, from healing salves to potions of protection against the dangers lurking in the mine. She quickly comes across thrustworthy and her light-hearted cheerfulness has a direct impact on those around her. She is not really strong but can fly small distances and is a fast runner.
+  - Animation: When she jumps, then the wings are flapping. 
+  - Capacities: The players uses her expertise in herbalism and alchemy. She can brew potions and concoctions to aid the players on their journey, from healing salves to potions of protection against the dangers lurking in the mine. She quickly comes across thrustworthy and her light-hearted cheerfulness has a direct impact on those around her. She is not really strong but can fly small distances and is a fast runner. 
 
 - Stone troll ():
   - Name: Brock
@@ -18,8 +18,8 @@
   - Name: Prof. Dr. Marjoulaine Lebuda
   - Description: A  elegant independent woman focused on their studies about hidden magical creatures. She handles rare and precise but even more powerful with the magician talents to take influence on beeings around her.
   - Outfit: She is long and thin and a long bordeau red dress and a fitting showl over head and shoulders encases her. 
-  - Capacities: Her huge knowladge about creatures and the fundamentals of beeings give her a sensual and accourate compassion. She can [...]
-Her sleekly attractive aura combinded with her straight focus easily is interpreted as arrogant and audaciously. She has a fixed fabel for science.  
+  - Capacities: Her huge knowladge about creatures and the fundamentals of beeings give her a sensual and accourate compassion. She can use their magician skills perfectly in ranged combat but needs a plenty of time to recharge after an attack. 
+Her sleekly attractive aura combinded with her straight focus easily is interpreted as arrogant and audaciously, that beeings dont trust her easlily. She has a fixed fabel for scientific methods.
  
 
 
