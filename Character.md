@@ -12,9 +12,12 @@
   - Description: Brock is a warm-hearted powerful troll with a calm beeing. He becomes a bit clumsy when he is under pressure or have a strong will to effect. Music and beauty of levity makes him sensual and loving immediately.
   - Outfit: His massive  body is covered with an ingrown armour. He wears a [...]
   - Animation: 
-Options : 
+Options 
+
 i) Clumsy Stumble: When walking or moving, Brock occasionally stumbles over his own feet, causing small tremors. Rocks and small debris might even jump slightly from the impact, emphasizing his massive size and clumsy nature.
+
 ii) Sensual Vibration: Whenever Brock experiences beauty or hears music, he emits a low, calming rumble from his body, akin to a gentle purr or hum. This vibration causes nearby flowers or leaves to sway gently, reflecting his loving and sensual side.
+
 iii) Armor Integration: As Brock prepares for battle or feels threatened, the ingrown armor visibly hardens and gains a more rugged texture, enhancing his formidable appearance. This transformation could be accompanied by a deep, echoing sound to emphasize the shift.
 
   - Capacities: Based on this look, he quickly comes across as dangerous but that first impression can change immediately when he choose the sensual first answer. His great strength and stabilty combinded with his mostly calm beeing can make him into great close-combat fighter without the need of any external aids.  
