@@ -20,8 +20,7 @@ siehe Notion. [Story](https://www.notion.so/DnD-6-3f19bb829d9c4bf5b709c060b96354
 - herbs
 - scroll (poem)
 - chalice 
-- armour
-- weapons
+- (armour, weapons, trash bought in town)
 
 # Chapter 2 (Inside the Mountain)
 
