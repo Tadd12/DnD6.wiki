@@ -13,4 +13,4 @@ You can also find everything conserning the Development:
 - [User Stories](UserStories)
 - [DevelopmentGuidelines](DevelopmentGuidelines)
 - [GraphicDesign](GraphicDesign)
-- []()
+- [Inventory Controls](Inventory Controls)
