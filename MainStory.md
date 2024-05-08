@@ -1,17 +1,8 @@
 # Chapter 1 (Town and Taverne)
-The Player will be sucked into the PnP-World while playing PnP.
-They awake as their Character in a abandoned, overgrown tavern.
-On a table in the taverne are a scroll and a chalice.
-The scroll contains a Poem explaining the chalice and a little stone.
+siehe Notion. [Story](https://www.notion.so/DnD-6-3f19bb829d9c4bf5b709c060b96354a5?pvs=4)
 
-When the player leave the tavern it vanishes.
-The player can talk to people in the town.
-The payer can not enter the houses (all doors are looked)
-
-The player can clean the entrence of the mine using pure strength or with the hammer of the blacksmith.
-
-## Characters
-3 im Characters
+## NPCs
+3 people to talk to: ! not up to date
   - old mine worker
     - the player learns about a mine accident that happened during a raid by bandits.
   - widow of a dead mine worker
@@ -19,18 +10,22 @@ The player can clean the entrence of the mine using pure strength or with the ha
   - Blacksmith
     - the player can get a hammer the helps to clear the entrance
 
-## Places
+## Places to draw 
 - Town
 - Tavern
 
 ## Items
-- scroll
+- doping/ poison
+- hammer
+- herbs
+- scroll (poem)
 - chalice 
-- Hammer
+- armour
+- weapons
 
 # Chapter 2 (Inside the Mountain)
 
-## Items
+## Items - not up to date
 - First [MacGuffin](https://de.wikipedia.org/wiki/MacGuffin) (Edelstein: Herz des Berges)
 
 
