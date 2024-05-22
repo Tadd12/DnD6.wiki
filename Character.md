@@ -41,7 +41,7 @@ Her sleekly attractive aura combinded with her straight focus easily is interpre
    - Role:  the player can get a hammer from him the helps to clear the entrance.
    - Personality: Despite his hard work and lonely surroundings, he has a dry sense of humour and is and is rough and cordial in his manner.
 
-- Retired Adventurer (Mine worker)
+- Retired Adventurer 
   - Description: Bran is a rugged warrior with a weather-beaten face and a scar running across one eye. He wears worn armor adorned with symbols of his past exploits and carries a trusty sword at his side.
   - Role:  The player learns about a mine accident that happened during a raid by bandits. Bran offers the player his experience as a seasoned adventurer. He can teach the player combat techniques and share stories of his past adventures, offering valuable insights into the dangers they may face in the mine.
   - Personality: stoic and pragmatic, with a no-nonsense approach to life. 
