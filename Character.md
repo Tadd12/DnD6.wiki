@@ -36,12 +36,10 @@ Her sleekly attractive aura combinded with her straight focus easily is interpre
    -  the player learns that the father Rahur was the protector of the "heart of the mountain"
 
 
-- Blacksmith (Sheriff)
-   - Description: stalwart figure, with a broad build and a no-nonsense demeanor. He wears a badge of authority on his chest and carries a well-worn revolver at his hip. He is the lawkeeper of the town, maintain order and protect citizens.
+- Blacksmith Finn 
+   - Description: stalwart figure, with a broad build and is known for helping those who prove themselves worthy. The city is close to his heart and he takes it seriously to check exactly who is worth his help.
    - Role:  the player can get a hammer from him the helps to clear the entrance.
-   - Personality: Finn is authoritative and decisive, with a strong sense of justice and duty. He takes his role as sheriff seriously and expects others to respect the law.
-    
-
+   - Personality: Despite his hard work and lonely surroundings, he has a dry sense of humour and is and is rough and cordial in his manner.
 
 - Retired Adventurer (Mine worker)
   - Description: Bran is a rugged warrior with a weather-beaten face and a scar running across one eye. He wears worn armor adorned with symbols of his past exploits and carries a trusty sword at his side.
