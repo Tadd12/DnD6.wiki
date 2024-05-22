@@ -33,7 +33,7 @@ Her sleekly attractive aura combinded with her straight focus easily is interpre
   - Description: Seraphina is a scholarly woman with a keen intellect and a thirst for knowledge. She dresses in flowing robes adorned with intricate patterns and carries a worn leather satchel filled with scrolls and tomes.
    - Role: Seraphina is the keeper of the town's history and lore. She can provide the player with valuable information about the mine's past, including its origins, notable events, and the significance of the "heart of the mountain."
    - Personality: curious, inquisitive, always eager to uncover hidden truths and untangle mysteries.
-   -  the player learns that the father was the protector of the "heart of the mountain"
+   -  the player learns that the father Rahur was the protector of the "heart of the mountain"
 
 
 - Blacksmith (Sheriff)
